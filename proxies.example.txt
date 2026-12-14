@@ -1,0 +1,12 @@
+# По одному прокси на строку. Поддерживаются HTTP/HTTPS прокси.
+# host:port
+127.0.0.1:8080
+
+# http(s)://host:port
+http://127.0.0.1:8081
+
+# http(s)://username:password@host:port
+http://username:password@127.0.0.1:8082
+
+# host:port:username:password
+127.0.0.1:8083:username:password

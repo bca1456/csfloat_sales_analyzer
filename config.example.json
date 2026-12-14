@@ -1,0 +1,19 @@
+{
+  "months": 3,
+  "steam_id64": "ВАШ_STEAM_ID64",
+  "steam_login": "ВАШ_STEAM_LOGIN",
+  "steam_password": "ВАШ_STEAM_PASSWORD",
+  "shared_secret": "",
+  "csfloat_api_key": "ВАШ_CSFLOAT_API_KEY",
+  "output_dir": "reports",
+  "cookie_file": "cookies.json",
+  "cache_dir": "cache",
+  "proxy_file": "proxies.txt",
+  "purchase_lookback_days": 365,
+  "cache_overlap_days": 30,
+  "csfloat_seller_fee_percent": 2.0,
+  "request_delay_seconds": 2.0,
+  "send_telegram": true,
+  "telegram_bot_token": "",
+  "telegram_chat_id": ""
+}

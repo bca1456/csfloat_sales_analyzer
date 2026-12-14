@@ -1,0 +1,13 @@
+# Секреты и локальные данные
+config.json
+proxies.txt
+cookies.json
+reports/
+cache/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
